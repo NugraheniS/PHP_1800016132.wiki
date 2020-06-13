@@ -199,7 +199,7 @@ Kemudian jalankan program di Webserver, dimana sebelumnya input datanya terlebih
 
 ![](https://github.com/NugraheniS/PHP_1800016132/blob/master/1.3.jpg)
 
-Kemudian jalankan program di Webserver, sehingga hasilnya seperti ini : 
+Sehingga hasilnya seperti ini : 
 
 ![](https://github.com/NugraheniS/PHP_1800016132/blob/master/1.4.jpg)
 
