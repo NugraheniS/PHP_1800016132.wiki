@@ -4,9 +4,9 @@ Berikut cara membuat form dan mengirim data ke file php.
 ## Membuat Form Biodata
 
 ### 1. Membuat form untuk input data
-Pertama membuat form yang memuat nim, nama, jenis kelamin, dan program studi.
+Langkah pertama membuat form yang memuat nim, nama, jenis kelamin, dan program studi.
 
-Maka kode HTML nya seperti berikut :
+Tulis kode HTML nya seperti berikut :
 ```
 <html>
 <head>
@@ -56,10 +56,10 @@ Kemudian jalankan program di Webserver, sehingga hasilnya seperti ini :
 
 ![](https://github.com/NugraheniS/PHP_1800016132/blob/master/0.5.jpg)
 
-### 2. Membuat file php untuk menerima hasil input data
-Selanjutnya membuat file php untuk menerima dan menampilkan hasil inputan data.
+### 2. Membuat file PHP untuk menerima hasil input data
+Selanjutnya membuat file PHP untuk menerima dan menampilkan hasil inputan data.
 
-Berikut kode PHP nya : 
+Tulis kode PHP nya seperti berikut : 
 ```
 <html>
 <head>
@@ -106,7 +106,7 @@ Sehingga hasilnya akan seperti ini :
 ### 1. Membuat form untuk input data
 Pertama membuat form yang memuat nim, nama, jenis kelamin, program studi, dan bahasa pemrograman yang dikuasai.
 
-Maka kode HTML nya seperti berikut :
+Tulis kode HTML nya seperti berikut :
 ```
 <html>
 <body>
@@ -145,7 +145,7 @@ Kemudian jalankan program di Webserver, sehingga hasilnya seperti ini :
 ### 2. Membuat file php untuk menerima hasil input data
 Selanjutnya membuat file php untuk menerima dan menampilkan hasil inputan data.
 
-Berikut kode PHP nya : 
+Tulis kode PHP nya seperti berikut: 
 ```
 <html>
 <head>
